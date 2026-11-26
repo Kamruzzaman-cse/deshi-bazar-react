@@ -105,7 +105,7 @@ export default function Navbar() {
           </Link>
         </div>
       </div>
-      <div className="stitch text-stone-300" />
+      <div className="stitch text-stone-200" />
 
       {open && (
         <div className="fixed inset-0 z-40 md:hidden" role="dialog" aria-modal="true" aria-label="Menu">

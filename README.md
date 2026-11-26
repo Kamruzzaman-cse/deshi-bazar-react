@@ -20,9 +20,8 @@ An e-commerce storefront for handmade Bangladeshi products, rebuilt in React fro
 
 ## Design
 
-The visual identity borrows from Bangladeshi craft: dashed **nakshi kantha running stitches** for
-dividers and focus rings, a **gamcha check** band in the header and footer, and the green and red
-of the national flag. Typefaces are Bricolage Grotesque (headings) and Hind Siliguri (body, Bangla + English).
+The visual identity borrows from Bangladeshi craft: a **gamcha check** band in the header and footer,
+real photos of handmade products, and the green and red of the national flag. Typefaces are Bricolage Grotesque (headings) and Hind Siliguri (body, Bangla + English).
 
 ## Tech Stack
 

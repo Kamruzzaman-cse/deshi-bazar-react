@@ -54,7 +54,7 @@ export default function Cart() {
   if (items.length === 0) {
     return (
       <div className="mx-auto max-w-md px-4 py-24 text-center">
-        <span className="mx-auto grid h-20 w-20 place-items-center rounded-full border-2 border-dashed border-stone-300 text-ink-soft">
+        <span className="mx-auto grid h-20 w-20 place-items-center rounded-full border-2 border-stone-300 text-ink-soft">
           <CartIcon width="32" height="32" />
         </span>
         <h1 className="mt-6 text-3xl font-bold">Your cart is empty</h1>
@@ -73,7 +73,7 @@ export default function Cart() {
         <section>
           <ul>
             {items.map((item) => (
-              <li key={item.id} className="flex gap-4 border-b border-dashed border-stone-300 py-6 first:pt-0">
+              <li key={item.id} className="flex gap-4 border-b border-stone-300 py-6 first:pt-0">
                 <Link to={`/product/${item.id}`} className="shrink-0">
                   <img src={item.image} alt={item.name} className="h-28 w-24 rounded-xl object-cover" />
                 </Link>

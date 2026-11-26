@@ -26,7 +26,7 @@ function Steps({ current }) {
     <ol className="flex items-center gap-3 text-sm">
       {steps.map((step, i) => (
         <li key={step} className="flex items-center gap-3">
-          <span className={`grid h-7 w-7 place-items-center rounded-full text-xs font-bold ${i <= current ? "bg-brand text-white" : "border-2 border-dashed border-stone-300 text-ink-soft"}`}>
+          <span className={`grid h-7 w-7 place-items-center rounded-full text-xs font-bold ${i <= current ? "bg-brand text-white" : "border-2 border-stone-300 text-ink-soft"}`}>
             {i + 1}
           </span>
           <span className={i === current ? "font-semibold" : "text-ink-soft"}>{step}</span>
@@ -64,7 +64,7 @@ export default function Checkout() {
     return (
       <div className="mx-auto max-w-xl px-4 py-16 text-center">
         <Steps current={2} />
-        <div className="mt-10 rounded-[2rem] border-2 border-dashed border-brand p-10">
+        <div className="mt-10 rounded-[2rem] border-2 border-brand p-10">
           <h1 className="text-4xl font-extrabold">ধন্যবাদ, {order.name}!</h1>
           <p className="mt-4 text-ink-soft">
             Order <b className="text-ink">#{order.id}</b> is placed. We'll call {order.phone} to confirm

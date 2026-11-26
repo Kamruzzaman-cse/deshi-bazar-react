@@ -54,7 +54,7 @@ export default function Home() {
             </Link>
             <Link
               to="/shop?category=Nakshi%20Kantha"
-              className="rounded-full border-2 border-dashed border-ink/30 px-7 py-3 font-semibold hover:border-brand hover:text-brand"
+              className="rounded-full border-2 border-ink/30 px-7 py-3 font-semibold hover:border-brand hover:text-brand"
             >
               Browse Nakshi Kantha
             </Link>
@@ -65,7 +65,7 @@ export default function Home() {
           <Link to={`/product/${saree.id}`} className="row-span-2 overflow-hidden rounded-[2rem]">
             <img src={saree.image} alt={saree.name} className="h-full w-full object-cover" />
           </Link>
-          <Link to={`/product/${kantha.id}`} className="overflow-hidden rounded-[2rem] outline-2 outline-offset-4 outline-sindoor outline-dashed">
+          <Link to={`/product/${kantha.id}`} className="overflow-hidden rounded-[2rem] outline-2 outline-offset-4 outline-sindoor outline-solid">
             <img src={kantha.image} alt={kantha.name} className="h-full w-full object-cover" />
           </Link>
           <Link to={`/product/${lamps.id}`} className="overflow-hidden rounded-[2rem]">
@@ -86,7 +86,7 @@ export default function Home() {
         <div className="grid grid-cols-2 gap-x-5 gap-y-8 sm:grid-cols-4">
           {categories.map((c) => (
             <Link key={c.name} to={`/shop?category=${encodeURIComponent(c.name)}`} className="group">
-              <div className="aspect-square overflow-hidden rounded-full bg-mist outline-2 outline-offset-4 outline-transparent outline-dashed transition group-hover:outline-brand">
+              <div className="aspect-square overflow-hidden rounded-full bg-mist outline-2 outline-offset-4 outline-transparent outline-solid transition group-hover:outline-brand">
                 <img src={c.image} alt="" className="h-full w-full object-cover" />
               </div>
               <p className="mt-3 text-center font-semibold group-hover:text-brand">{c.name}</p>
@@ -112,7 +112,7 @@ export default function Home() {
           <img src={byId(19).images[1]} alt="An artisan stitching a red nakshi kantha" className="h-72 w-full object-cover md:h-full" />
           <div className="p-8 md:p-12">
             <h2 className="text-3xl font-bold md:text-4xl">One kantha, many weeks of stitching</h2>
-            <div className="stitch my-6 w-24 text-turmeric" />
+            <div className="my-6 h-1 w-16 rounded-full bg-turmeric" />
             <p className="leading-relaxed text-stone-300">
               A nakshi kantha is stitched by hand, one running stitch at a time, often by a group
               of women working together over several weeks. When you buy one, the money goes back

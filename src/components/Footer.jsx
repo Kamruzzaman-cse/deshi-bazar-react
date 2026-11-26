@@ -45,7 +45,7 @@ export default function Footer() {
               href="https://linkedin.com/in/kamruzzaman-amit-dev"
               target="_blank"
               rel="noreferrer"
-              className="font-semibold text-white underline decoration-turmeric decoration-dashed underline-offset-4 hover:text-turmeric"
+              className="font-semibold text-white underline decoration-turmeric underline-offset-4 hover:text-turmeric"
             >
               Kamruzzaman Amit
             </a>

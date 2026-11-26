@@ -67,7 +67,7 @@ function ProductView({ product }) {
                   key={img}
                   onClick={() => setActiveImage(img)}
                   aria-label={`Show image ${i + 1}`}
-                  className={`h-20 w-20 overflow-hidden rounded-xl border-2 border-dashed p-0.5 ${img === activeImage ? "border-brand" : "border-transparent"}`}
+                  className={`h-20 w-20 overflow-hidden rounded-xl border-2 p-0.5 ${img === activeImage ? "border-brand" : "border-transparent"}`}
                 >
                   <img src={img} alt="" className="h-full w-full rounded-lg object-cover" />
                 </button>

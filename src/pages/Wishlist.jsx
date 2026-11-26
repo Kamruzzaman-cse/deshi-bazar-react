@@ -11,7 +11,7 @@ export default function Wishlist() {
   if (items.length === 0) {
     return (
       <div className="mx-auto max-w-md px-4 py-24 text-center">
-        <span className="mx-auto grid h-20 w-20 place-items-center rounded-full border-2 border-dashed border-stone-300 text-sindoor">
+        <span className="mx-auto grid h-20 w-20 place-items-center rounded-full border-2 border-stone-300 text-sindoor">
           <HeartIcon width="32" height="32" />
         </span>
         <h1 className="mt-6 text-3xl font-bold">No saved items yet</h1>

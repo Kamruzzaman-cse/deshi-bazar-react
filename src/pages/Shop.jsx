@@ -135,7 +135,7 @@ export default function Shop() {
           )}
 
           {filtered.length === 0 ? (
-            <div className="rounded-3xl border-2 border-dashed border-stone-300 p-12 text-center">
+            <div className="rounded-3xl border-2 border-stone-300 p-12 text-center">
               <h2 className="text-2xl font-bold">No products match these filters</h2>
               <p className="mt-2 text-ink-soft">Try a different search word or remove a filter.</p>
               <button onClick={reset} className="mt-6 rounded-full bg-brand px-6 py-3 font-semibold text-white hover:bg-brand-dark">
