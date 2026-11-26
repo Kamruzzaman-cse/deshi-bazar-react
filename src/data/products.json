@@ -1,0 +1,603 @@
+[
+  {
+    "id": 1,
+    "name": "Red Dhakai Jamdani Saree",
+    "category": "Sarees",
+    "price": 8500,
+    "rating": 4.9,
+    "stock": 12,
+    "image": "/images/red-jamdani-saree.webp",
+    "images": [
+      "/images/red-jamdani-saree.webp"
+    ],
+    "description": "Hand-woven Dhakai Jamdani in festive red with delicate motifs, a timeless pick for weddings and Pohela Boishakh."
+  },
+  {
+    "id": 2,
+    "name": "Blue Cotton Silk Jamdani Saree",
+    "category": "Sarees",
+    "price": 7200,
+    "rating": 4.8,
+    "stock": 19,
+    "image": "/images/blue-jamdani-saree.webp",
+    "images": [
+      "/images/blue-jamdani-saree.webp"
+    ],
+    "description": "Lightweight cotton-silk Jamdani in vivid blue, woven by artisans of Rupganj."
+  },
+  {
+    "id": 3,
+    "name": "Checked Tant Cotton Saree",
+    "category": "Sarees",
+    "price": 2400,
+    "rating": 4.6,
+    "stock": 26,
+    "image": "/images/tant-cotton-saree.webp",
+    "images": [
+      "/images/tant-cotton-saree.webp"
+    ],
+    "description": "Breathable Tangail tant saree with a classic checked body and red border, perfect for daily wear."
+  },
+  {
+    "id": 4,
+    "name": "Maroon Embroidered Silk Saree",
+    "category": "Sarees",
+    "price": 6500,
+    "rating": 4.7,
+    "stock": 33,
+    "image": "/images/maroon-silk-saree.webp",
+    "images": [
+      "/images/maroon-silk-saree.webp"
+    ],
+    "description": "Rich maroon silk saree with subtle embroidery for evening events."
+  },
+  {
+    "id": 5,
+    "name": "Multicolor Printed Cotton Panjabi",
+    "category": "Panjabi",
+    "price": 2200,
+    "rating": 4.5,
+    "stock": 10,
+    "image": "/images/printed-cotton-panjabi.webp",
+    "images": [
+      "/images/printed-cotton-panjabi.webp"
+    ],
+    "description": "Vibrant all-over printed panjabi in soft cotton, made for Eid and holud celebrations."
+  },
+  {
+    "id": 6,
+    "name": "Embroidered Koti & Panjabi Set",
+    "category": "Panjabi",
+    "price": 4800,
+    "rating": 4.8,
+    "stock": 17,
+    "image": "/images/embroidered-koti-set.webp",
+    "images": [
+      "/images/embroidered-koti-set.webp"
+    ],
+    "description": "Two-piece set with an embroidered koti over an off-white panjabi."
+  },
+  {
+    "id": 7,
+    "name": "Striped Handloom Panjabi",
+    "category": "Panjabi",
+    "price": 1950,
+    "rating": 4.4,
+    "stock": 24,
+    "image": "/images/striped-cotton-panjabi.webp",
+    "images": [
+      "/images/striped-cotton-panjabi.webp"
+    ],
+    "description": "Handloom striped panjabi with a relaxed fit for everyday comfort."
+  },
+  {
+    "id": 8,
+    "name": "Grey Linen Panjabi",
+    "category": "Panjabi",
+    "price": 2600,
+    "rating": 4.6,
+    "stock": 31,
+    "image": "/images/grey-linen-panjabi.webp",
+    "images": [
+      "/images/grey-linen-panjabi.webp"
+    ],
+    "description": "Minimal grey linen panjabi with a band collar, smart enough for office and Jummah."
+  },
+  {
+    "id": 9,
+    "name": "Caramel Brown Cotton Panjabi",
+    "category": "Panjabi",
+    "price": 2300,
+    "rating": 4.5,
+    "stock": 8,
+    "image": "/images/brown-cotton-panjabi.webp",
+    "images": [
+      "/images/brown-cotton-panjabi.webp"
+    ],
+    "description": "Warm caramel cotton panjabi with a clean cut and wooden-tone buttons."
+  },
+  {
+    "id": 10,
+    "name": "Dusty Pink Embroidered Panjabi",
+    "category": "Panjabi",
+    "price": 2900,
+    "rating": 4.7,
+    "stock": 15,
+    "image": "/images/pink-panjabi.webp",
+    "images": [
+      "/images/pink-panjabi.webp"
+    ],
+    "description": "Dusty pink panjabi with embroidered cuffs for a refined festive look."
+  },
+  {
+    "id": 11,
+    "name": "Red Handloom Gamcha",
+    "category": "Gamcha",
+    "price": 350,
+    "rating": 4.3,
+    "stock": 22,
+    "image": "/images/red-handloom-gamcha.webp",
+    "images": [
+      "/images/red-handloom-gamcha.webp"
+    ],
+    "description": "Classic red handloom gamcha, soft and quick-drying."
+  },
+  {
+    "id": 12,
+    "name": "Checked Gamcha Set (Pack of 3)",
+    "category": "Gamcha",
+    "price": 850,
+    "rating": 4.4,
+    "stock": 29,
+    "image": "/images/checked-gamcha-set.webp",
+    "images": [
+      "/images/checked-gamcha-set.webp"
+    ],
+    "description": "Three colorful checked gamchas woven on traditional looms."
+  },
+  {
+    "id": 13,
+    "name": "Yellow & Red Check Gamcha",
+    "category": "Gamcha",
+    "price": 380,
+    "rating": 4.2,
+    "stock": 6,
+    "image": "/images/yellow-check-gamcha.webp",
+    "images": [
+      "/images/yellow-check-gamcha.webp"
+    ],
+    "description": "Bright yellow and red check gamcha in thick cotton."
+  },
+  {
+    "id": 14,
+    "name": "Assorted Gamcha Bundle (Pack of 6)",
+    "category": "Gamcha",
+    "price": 1500,
+    "rating": 4.5,
+    "stock": 13,
+    "image": "/images/assorted-gamcha-bundle.webp",
+    "images": [
+      "/images/assorted-gamcha-bundle.webp"
+    ],
+    "description": "Six assorted handloom gamchas, great value for family use."
+  },
+  {
+    "id": 15,
+    "name": "Orange Check Cotton Towel",
+    "category": "Gamcha",
+    "price": 450,
+    "rating": 4.3,
+    "stock": 20,
+    "image": "/images/orange-check-towel.webp",
+    "images": [
+      "/images/orange-check-towel.webp"
+    ],
+    "description": "Soft orange-and-white check towel with tassel ends."
+  },
+  {
+    "id": 16,
+    "name": "Figurative Nakshi Kantha Wall Hanging",
+    "category": "Nakshi Kantha",
+    "price": 5500,
+    "rating": 4.9,
+    "stock": 27,
+    "image": "/images/figurative-nakshi-kantha.webp",
+    "images": [
+      "/images/figurative-nakshi-kantha.webp"
+    ],
+    "description": "Hand-stitched kantha telling a village story in running stitch, framed on deep maroon."
+  },
+  {
+    "id": 17,
+    "name": "Pink Nakshi Kantha Bedspread",
+    "category": "Nakshi Kantha",
+    "price": 4200,
+    "rating": 4.7,
+    "stock": 34,
+    "image": "/images/pink-nakshi-kantha.webp",
+    "images": [
+      "/images/pink-nakshi-kantha.webp"
+    ],
+    "description": "Bold pink bedspread with geometric kantha embroidery."
+  },
+  {
+    "id": 18,
+    "name": "Floral Nakshi Kantha Bedsheet",
+    "category": "Nakshi Kantha",
+    "price": 6800,
+    "rating": 4.8,
+    "stock": 11,
+    "image": "/images/white-nakshi-kantha.webp",
+    "images": [
+      "/images/white-nakshi-kantha.webp"
+    ],
+    "description": "Fine floral kantha work on an off-white base, months of handwork in every piece."
+  },
+  {
+    "id": 19,
+    "name": "Red Nakshi Kantha Bedspread",
+    "category": "Nakshi Kantha",
+    "price": 4500,
+    "rating": 4.7,
+    "stock": 18,
+    "image": "/images/red-nakshi-kantha.webp",
+    "images": [
+      "/images/red-nakshi-kantha.webp",
+      "/images/red-nakshi-kantha-2.webp"
+    ],
+    "description": "Vibrant red bedspread with traditional motifs, hand-embroidered by rural women artisans."
+  },
+  {
+    "id": 20,
+    "name": "Black Floral Kantha Bedspread",
+    "category": "Nakshi Kantha",
+    "price": 4900,
+    "rating": 4.6,
+    "stock": 25,
+    "image": "/images/black-nakshi-kantha.webp",
+    "images": [
+      "/images/black-nakshi-kantha.webp"
+    ],
+    "description": "Dramatic black bedspread with multicolor floral kantha embroidery."
+  },
+  {
+    "id": 21,
+    "name": "Colorful Shital Pati Mat",
+    "category": "Handicraft",
+    "price": 1800,
+    "rating": 4.6,
+    "stock": 32,
+    "image": "/images/colorful-shital-pati.webp",
+    "images": [
+      "/images/colorful-shital-pati.webp",
+      "/images/colorful-shital-pati-2.webp"
+    ],
+    "description": "Cool, smooth Sylheti shital pati with woven colorful patterns."
+  },
+  {
+    "id": 22,
+    "name": "Natural Shital Pati Mat",
+    "category": "Handicraft",
+    "price": 1300,
+    "rating": 4.4,
+    "stock": 9,
+    "image": "/images/natural-shital-pati.webp",
+    "images": [
+      "/images/natural-shital-pati.webp"
+    ],
+    "description": "Plain natural shital pati, the traditional summer floor mat."
+  },
+  {
+    "id": 23,
+    "name": "Paisley Print Jute Tote",
+    "category": "Handicraft",
+    "price": 650,
+    "rating": 4.5,
+    "stock": 16,
+    "image": "/images/paisley-jute-bag.webp",
+    "images": [
+      "/images/paisley-jute-bag.webp"
+    ],
+    "description": "Sturdy jute tote with a blue paisley panel and cotton handles."
+  },
+  {
+    "id": 24,
+    "name": "Graphic Print Jute Bag",
+    "category": "Handicraft",
+    "price": 550,
+    "rating": 4.2,
+    "stock": 23,
+    "image": "/images/beard-print-jute-bag.webp",
+    "images": [
+      "/images/beard-print-jute-bag.webp"
+    ],
+    "description": "Eco-friendly jute bag with a fun graphic print."
+  },
+  {
+    "id": 25,
+    "name": "Tree of Life Jute Bag",
+    "category": "Handicraft",
+    "price": 550,
+    "rating": 4.4,
+    "stock": 30,
+    "image": "/images/tree-print-jute-bag.webp",
+    "images": [
+      "/images/tree-print-jute-bag.webp"
+    ],
+    "description": "Natural jute shopping bag with a hand-printed tree motif."
+  },
+  {
+    "id": 26,
+    "name": "Hand-Painted Terracotta Vase",
+    "category": "Home Decor",
+    "price": 1450,
+    "rating": 4.6,
+    "stock": 7,
+    "image": "/images/painted-terracotta-vase.webp",
+    "images": [
+      "/images/painted-terracotta-vase.webp"
+    ],
+    "description": "Black terracotta vase with a hand-painted folk-art neck."
+  },
+  {
+    "id": 27,
+    "name": "Folk Art Painted Pot",
+    "category": "Home Decor",
+    "price": 1250,
+    "rating": 4.7,
+    "stock": 14,
+    "image": "/images/floral-painted-pot.webp",
+    "images": [
+      "/images/floral-painted-pot.webp"
+    ],
+    "description": "Round terracotta pot hand-painted with orange folk motifs."
+  },
+  {
+    "id": 28,
+    "name": "Large Terracotta Garden Vase",
+    "category": "Home Decor",
+    "price": 3200,
+    "rating": 4.5,
+    "stock": 21,
+    "image": "/images/cretan-terracotta-vase.webp",
+    "images": [
+      "/images/cretan-terracotta-vase.webp"
+    ],
+    "description": "Tall amphora-style terracotta vase for gardens and verandas."
+  },
+  {
+    "id": 29,
+    "name": "Carved Terracotta Planter",
+    "category": "Home Decor",
+    "price": 1900,
+    "rating": 4.6,
+    "stock": 28,
+    "image": "/images/carved-terracotta-planter.webp",
+    "images": [
+      "/images/carved-terracotta-planter.webp"
+    ],
+    "description": "Hand-carved floral terracotta planter for indoor or outdoor plants."
+  },
+  {
+    "id": 30,
+    "name": "Painted Terracotta Flower Pot",
+    "category": "Home Decor",
+    "price": 750,
+    "rating": 4.4,
+    "stock": 5,
+    "image": "/images/terracotta-flower-pot.webp",
+    "images": [
+      "/images/terracotta-flower-pot.webp"
+    ],
+    "description": "Small orange terracotta pot with white hand-painted details."
+  },
+  {
+    "id": 31,
+    "name": "Painted Terracotta Vase Set of 3",
+    "category": "Home Decor",
+    "price": 2100,
+    "rating": 4.8,
+    "stock": 12,
+    "image": "/images/terracotta-vase-set.webp",
+    "images": [
+      "/images/terracotta-vase-set.webp"
+    ],
+    "description": "Three hand-painted terracotta vases in black and earthy tones."
+  },
+  {
+    "id": 32,
+    "name": "Engraved Terracotta Vase",
+    "category": "Home Decor",
+    "price": 1350,
+    "rating": 4.5,
+    "stock": 19,
+    "image": "/images/engraved-terracotta-vase.webp",
+    "images": [
+      "/images/engraved-terracotta-vase.webp"
+    ],
+    "description": "Natural terracotta vase engraved with village figures."
+  },
+  {
+    "id": 33,
+    "name": "Fish Motif Vase Set",
+    "category": "Home Decor",
+    "price": 1750,
+    "rating": 4.6,
+    "stock": 26,
+    "image": "/images/fish-motif-vase-set.webp",
+    "images": [
+      "/images/fish-motif-vase-set.webp"
+    ],
+    "description": "Bright orange terracotta set painted with traditional fish motifs."
+  },
+  {
+    "id": 34,
+    "name": "Bamboo Cylinder Floor Lamp",
+    "category": "Home Decor",
+    "price": 3500,
+    "rating": 4.6,
+    "stock": 33,
+    "image": "/images/bamboo-floor-lamp.webp",
+    "images": [
+      "/images/bamboo-floor-lamp.webp"
+    ],
+    "description": "Tall woven bamboo lamp that casts warm patterned light."
+  },
+  {
+    "id": 35,
+    "name": "Bamboo Table Lamp Set",
+    "category": "Home Decor",
+    "price": 4200,
+    "rating": 4.8,
+    "stock": 10,
+    "image": "/images/bamboo-lamp-trio.webp",
+    "images": [
+      "/images/bamboo-lamp-trio.webp"
+    ],
+    "description": "Set of woven bamboo lamps in three heights for a cozy corner."
+  },
+  {
+    "id": 36,
+    "name": "Bamboo Lantern Table Lamp",
+    "category": "Home Decor",
+    "price": 1650,
+    "rating": 4.5,
+    "stock": 17,
+    "image": "/images/bamboo-lantern-lamp.webp",
+    "images": [
+      "/images/bamboo-lantern-lamp.webp"
+    ],
+    "description": "Round woven bamboo lantern lamp with a wooden base."
+  },
+  {
+    "id": 37,
+    "name": "Bamboo Night Lamp",
+    "category": "Home Decor",
+    "price": 1450,
+    "rating": 4.4,
+    "stock": 24,
+    "image": "/images/bamboo-cylinder-lamp.webp",
+    "images": [
+      "/images/bamboo-cylinder-lamp.webp"
+    ],
+    "description": "Compact cylinder bamboo lamp, ideal as a bedside light."
+  },
+  {
+    "id": 38,
+    "name": "Oval Bamboo Table Lamp",
+    "category": "Home Decor",
+    "price": 1850,
+    "rating": 4.7,
+    "stock": 31,
+    "image": "/images/bamboo-oval-lamp.webp",
+    "images": [
+      "/images/bamboo-oval-lamp.webp"
+    ],
+    "description": "Oval woven bamboo shade on a pine wood stand."
+  },
+  {
+    "id": 39,
+    "name": "Brass Birds on Branch Showpiece",
+    "category": "Home Decor",
+    "price": 2800,
+    "rating": 4.8,
+    "stock": 8,
+    "image": "/images/brass-birds.webp",
+    "images": [
+      "/images/brass-birds.webp",
+      "/images/brass-birds-2.webp"
+    ],
+    "description": "Handcrafted brass sculpture of two birds on a branch."
+  },
+  {
+    "id": 40,
+    "name": "Dokra Brass Cow Cart",
+    "category": "Home Decor",
+    "price": 3600,
+    "rating": 4.9,
+    "stock": 15,
+    "image": "/images/dokra-cow-cart.webp",
+    "images": [
+      "/images/dokra-cow-cart.webp"
+    ],
+    "description": "Traditional lost-wax dokra brass cart pulled by bullocks."
+  },
+  {
+    "id": 41,
+    "name": "Dark Brown Leather Long Wallet",
+    "category": "Leather",
+    "price": 1650,
+    "rating": 4.6,
+    "stock": 22,
+    "image": "/images/dark-leather-long-wallet.webp",
+    "images": [
+      "/images/dark-leather-long-wallet.webp"
+    ],
+    "description": "Genuine leather long wallet with multiple card slots."
+  },
+  {
+    "id": 42,
+    "name": "Black Bifold Leather Wallet",
+    "category": "Leather",
+    "price": 950,
+    "rating": 4.4,
+    "stock": 29,
+    "image": "/images/black-bifold-wallet.webp",
+    "images": [
+      "/images/black-bifold-wallet.webp"
+    ],
+    "description": "Slim black bifold wallet with a metal corner accent."
+  },
+  {
+    "id": 43,
+    "name": "Cognac Leather Long Wallet",
+    "category": "Leather",
+    "price": 1450,
+    "rating": 4.7,
+    "stock": 6,
+    "image": "/images/cognac-long-wallet.webp",
+    "images": [
+      "/images/cognac-long-wallet.webp"
+    ],
+    "description": "Smooth cognac leather wallet that ages beautifully."
+  },
+  {
+    "id": 44,
+    "name": "Leather Belt Phone Pouch",
+    "category": "Leather",
+    "price": 1100,
+    "rating": 4.3,
+    "stock": 13,
+    "image": "/images/leather-phone-pouch.webp",
+    "images": [
+      "/images/leather-phone-pouch.webp"
+    ],
+    "description": "Rugged dark leather pouch with a snap button."
+  },
+  {
+    "id": 45,
+    "name": "Silver Statement Jhumka",
+    "category": "Jewellery",
+    "price": 950,
+    "rating": 4.6,
+    "stock": 20,
+    "image": "/images/silver-statement-jhumka.webp",
+    "images": [
+      "/images/silver-statement-jhumka.webp"
+    ],
+    "description": "Statement silver-tone jhumka with stone-studded rings."
+  },
+  {
+    "id": 46,
+    "name": "Oxidised Silver Jhumka",
+    "category": "Jewellery",
+    "price": 650,
+    "rating": 4.5,
+    "stock": 27,
+    "image": "/images/oxidised-jhumka.webp",
+    "images": [
+      "/images/oxidised-jhumka.webp"
+    ],
+    "description": "Classic oxidised jhumka with a mandala stud top."
+  }
+]
