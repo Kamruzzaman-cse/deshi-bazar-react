@@ -3,7 +3,7 @@
 An e-commerce storefront for handmade Bangladeshi products, rebuilt in React from my original
 [vanilla JS version](https://github.com/Kamruzzaman-cse/deshi-bazar).
 
-**Live demo:** _add your Vercel link here_
+**Live demo:** https://deshi-bazar-react.vercel.app
 
 ## Features
 
@@ -16,6 +16,7 @@ An e-commerce storefront for handmade Bangladeshi products, rebuilt in React fro
 - Free-delivery progress bar, coupon codes (`DESHI10`, `WELCOME20`)
 - Checkout with step indicator, BD mobile number validation, delivery area and payment method (COD, bKash, Nagad)
 - Accessible: keyboard focus styles, ARIA labels, reduced-motion support
+- Fully responsive, from mobile to desktop
 
 ## Design
 
@@ -25,7 +26,7 @@ of the national flag. Typefaces are Bricolage Grotesque (headings) and Hind Sili
 
 ## Tech Stack
 
-React 19 · Vite · Redux Toolkit · React Router · Tailwind CSS v4
+React 19 · Vite · Redux Toolkit · React Router · Tailwind CSS v4 · Deployed on Vercel
 
 ## Getting Started
 
@@ -41,21 +42,27 @@ Then open http://localhost:5173
 ## Project Structure
 
 ```
+public/
+└── images/        # optimized WebP product photos
 src/
-├── components/   # Navbar, Footer, ProductCard, FilterSidebar, CartItem
-├── pages/        # Home, Shop, ProductDetails, Cart, Checkout, NotFound
-├── store/        # Redux store and cart slice
-├── data/         # products.json
-public/images/    # optimized WebP product photos
-└── utils.js      # price formatting, delivery charges
+├── components/    # Navbar, Footer, ProductCard, FilterSidebar, QuantityControl, Toast, TrustList, Icons
+├── pages/         # Home, Shop, ProductDetails, Cart, Checkout, Wishlist, NotFound
+├── store/         # Redux store with cart, wishlist and UI (toast) slices
+├── data/          # products.json
+├── utils.js       # price formatting and delivery charge rules
+├── App.jsx        # routes
+└── main.jsx       # app entry with Redux Provider and Router
 ```
 
 ## What I Learned
 
 - Moving from DOM manipulation to component-based UI
-- Global state management with Redux Toolkit slices and selectors
-- Client-side routing with React Router
+- Global state management with Redux Toolkit slices, selectors and `prepare` callbacks
+- Persisting state to `localStorage` with a store subscription
+- Client-side routing with React Router, including URL query parameters for search and filters
 - Derived state with `useMemo` for filtering and sorting
+- Form validation and accessible UI patterns (ARIA labels, focus styles, live regions)
+- Deploying a single-page app to Vercel with client-side route rewrites
 
 ## Note
 
